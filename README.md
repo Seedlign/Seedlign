@@ -1,66 +1,86 @@
-<!-- ============ USERNAME (animated flow header) ============ -->
+<!-- ============ SEED LOCKUP ============ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1A12,50:238636,100:3FB950&height=200&section=header&text=Seedlign&fontSize=70&fontColor=ffffff&fontAlignY=40&animation=fadeIn" alt="Seedlign" width="100%" />
-</p>
-
-<!-- ============ SOCIAL BUTTONS ============ -->
-<p align="center">
-  <a href="#" title="havent put it yet oops :p">
-    <img src="https://img.shields.io/badge/LinkedIn-1a7f37?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="#" title="havent put it yet oops :p">
-    <img src="https://img.shields.io/badge/Portfolio-238636?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://github.com/Seedlign?tab=followers">
-    <img src="https://img.shields.io/github/followers/Seedlign?label=Follow&style=for-the-badge&logo=github&logoColor=white&color=2ea043&labelColor=1a7f37" alt="Follow" />
+  <a href="https://ricbarrios.dev">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/lockup-dark.svg">
+      <img src="assets/lockup-light.svg" alt="SEED" width="240">
+    </picture>
   </a>
 </p>
 
-<!-- ============ ANIMATED HEADER ============ -->
-<h1 align="center">
-  <a href="https://github.com/Seedlign">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=1200&color=3FB950&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Seedlign;im+bad+at+coding+ngl;so+i+let+AI+do+the+typing;i+can+still+code+by+hand+tho;and+i+build+actual+systems" alt="Typing header" />
-  </a>
-</h1>
-
-<!-- ============ TOTAL CONTRIBUTIONS / STREAK ============ -->
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Seedlign&hide_border=true&background=0D1A12&stroke=238636&ring=3FB950&fire=3FB950&currStreakNum=7EE787&sideNums=7EE787&currStreakLabel=3FB950&sideLabels=3FB950&dates=57806A" alt="Total contributions / streak" height="180" />
+  <code>~/seedlign/</code> &nbsp;·&nbsp; Ric Ian Barrios &nbsp;·&nbsp; BS CS, FEU Tech &nbsp;·&nbsp; Manila, PH &nbsp;·&nbsp; <b>open to work</b>
 </p>
 
-<!-- ============ CONTRIBUTION GRAPH ============ -->
+<!-- ============ TYPING LINE ============ -->
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Seedlign&hide_title=true&hide_border=true&area=true&bg_color=0D1A12&color=7EE787&line=3FB950&point=7EE787&area_color=238636&area=true" alt="Contribution graph" width="90%" />
+  <a href="https://ricbarrios.dev">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Ubuntu+Mono&weight=400&size=20&duration=2800&pause=1200&color=B8E63C&center=true&vCenter=true&width=600&lines=%3E+Software+Developer">
+      <img src="https://readme-typing-svg.demolab.com?font=Ubuntu+Mono&weight=400&size=20&duration=2800&pause=1200&color=4E7A12&center=true&vCenter=true&width=600&lines=%3E+Software+Developer" alt="> Software Developer">
+    </picture>
+  </a>
 </p>
 
-<!-- ============ TECH STACK ============ -->
-<h3 align="center">Tech Stack</h3>
+<!-- ============ LINKS ============ -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-238636?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-238636?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-238636?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-238636?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-238636?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Git-238636?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <a href="https://ricbarrios.dev"><img src="https://img.shields.io/badge/PORTFOLIO-ricbarrios.dev-B8E63C?style=flat-square&labelColor=0F0F0E" alt="Portfolio: ricbarrios.dev"></a>
+  <a href="https://www.linkedin.com/in/ricbarrios"><img src="https://img.shields.io/badge/LINKEDIN-ricbarrios-B8E63C?style=flat-square&labelColor=0F0F0E" alt="LinkedIn: ricbarrios"></a>
+  <a href="https://ricbarrios.dev/qualifications"><img src="https://img.shields.io/badge/RESUME-%E2%86%93-B8E63C?style=flat-square&labelColor=0F0F0E" alt="Resume and CV"></a>
+  <a href="https://github.com/Seedlign?tab=followers"><img src="https://img.shields.io/github/followers/Seedlign?label=FOLLOW&style=flat-square&color=B8E63C&labelColor=0F0F0E" alt="Follow"></a>
 </p>
 
-<!-- ============ STARRED PROJECTS (own) ============ -->
-<!-- STARS:START -->
+<!-- ============ THE SEED (opens into an eye) ============ -->
 <p align="center">
-  <a href="https://github.com/Emyol/KitaKo_Codebase">
-    <img src="https://img.shields.io/badge/KitaKo__Codebase-238636?style=for-the-badge&logo=github&logoColor=white" alt="KitaKo_Codebase" />
-  </a>
-  <a href="https://github.com/Seedlign/cc-fluidity">
-    <img src="https://img.shields.io/badge/cc--fluidity-238636?style=for-the-badge&logo=github&logoColor=white" alt="cc-fluidity" />
-  </a>
-  <a href="https://github.com/Seedlign/wikimedia-metadata-scraper">
-    <img src="https://img.shields.io/badge/wikimedia--metadata--scraper-238636?style=for-the-badge&logo=github&logoColor=white" alt="wikimedia-metadata-scraper" />
+  <a href="https://ricbarrios.dev">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/eye-dark.gif">
+      <img src="assets/eye-light.gif" alt="The ASCII seed from ricbarrios.dev opening into an eye that looks around, blinks and closes back into a seed" width="720">
+    </picture>
   </a>
 </p>
-<!-- STARS:END -->
 
+
+---
+
+## `01` stack
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" alt="Stack: Python, TypeScript, JavaScript, C, C++, SQL, HTML, CSS, Dart, React, Next.js, Flutter, Godot, OpenGL, Three.js, Vite, Git, CI/CD, n8n, ONNX, Vitest, Supabase" width="860">
+</picture>
+
+## `02` projects
+
+<a href="https://ricbarrios.dev/projects">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/project-dark.png">
+    <img src="assets/project-light.png" alt="A project sheet on ricbarrios.dev: the Homestead trailer above its README box" width="860">
+  </picture>
+</a>
+
+```
+~/projects/                                                                     08
+```
+
+| #  | project | what | when |
+| -- | ------- | ---- | ---- |
+| 01 | [KitaKo](https://ricbarrios.dev/projects/kitako) &nbsp;[`repo`](https://github.com/Emyol/KitaKo_Codebase) | Offline photo search on the phone, in English, Filipino or Taglish. Undergraduate thesis. | MAY 2026 |
+| 02 | [Homestead](https://ricbarrios.dev/projects/homestead) &nbsp;[`repo`](https://github.com/TadeyRuk/Homestead) | Co-op space-mission game: build a rocket, fly it, land and do the job. NASA Space Apps 2026. | NOV 2026 |
+| 03 | [Kislap](https://ricbarrios.dev/projects/kislap) &nbsp;[`repo`](https://github.com/Romeo-04/kislap) | A reading game for Filipino kids, with a speech model in the browser that listens. | OCT 2026 |
+| 04 | [Contextify](https://ricbarrios.dev/projects/contextify) &nbsp;[`repo`](https://github.com/Sephew/contextify) | Retrieves the right reasoning framework for a problem, not documents that look like it. | JUL 2026 |
+| 05 | [Doodle Fight](https://ricbarrios.dev/projects/doodle-fight) &nbsp;[`repo`](https://github.com/Emyol/CursorBuild) | A real-time drawing race for 2 to 8 players, judged by a model. | AUG 2026 |
+| 06 | [Cha-Tsing](https://ricbarrios.dev/projects/cha-tsing) &nbsp;[`repo`](https://github.com/Romeo-04/Cha-Tsing) | Budgeting by feeding your expenses to Chico the monkey. | MAY 2026 |
+| 07 | [cc-fluidity](https://ricbarrios.dev/projects/cc-fluidity) &nbsp;[`repo`](https://github.com/Seedlign/cc-fluidity) | Claude Code rate limits as two tubes of liquid in VS Code. | JUN 2026 |
+| 08 | [Sawa](https://ricbarrios.dev/projects/sawa) | A programming language in Filipino that compiles to readable Python. | MAR 2026 |
+
+<!-- ============ ACTIVITY ============ -->
 <p align="center">
-  <a href="https://github.com/Seedlign?tab=stars">
-    <img src="https://img.shields.io/badge/%E2%86%92%20View%20all%20starred%20projects-238636?style=for-the-badge&logoColor=white" alt="View all starred projects" />
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=Seedlign&hide_border=true&background=0A0A0A&stroke=2A2A27&ring=B8E63C&fire=B8E63C&currStreakNum=EDEDE6&sideNums=EDEDE6&currStreakLabel=B8E63C&sideLabels=8C8B85&dates=5C5B56">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Seedlign&hide_border=true&background=E9E7E0&stroke=C9C6BD&ring=4E7A12&fire=4E7A12&currStreakNum=0F0F0E&sideNums=0F0F0E&currStreakLabel=4E7A12&sideLabels=5C5B56&dates=5C5B56" alt="Total contributions and streak" height="170">
+  </picture>
 </p>
+
+
+<p align="center"><sub><code>&gt;_</code> <a href="https://ricbarrios.dev">ricbarrios.dev</a></sub></p>

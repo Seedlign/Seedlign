@@ -78,8 +78,8 @@ def build_block(repos):
         label = shield_escape(name)
         lines.append(f'  <a href="https://github.com/{full}">')
         lines.append(
-            f'    <img src="https://img.shields.io/badge/{label}-238636'
-            f'?style=for-the-badge&logo=github&logoColor=white" alt="{name}" />'
+            f'    <img src="https://img.shields.io/badge/{label}-B8E63C'
+            f'?style=flat-square&logo=github&logoColor=B8E63C&labelColor=0F0F0E" alt="{name}" />'
         )
         lines.append("  </a>")
     lines.append("</p>")
